@@ -30,7 +30,7 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",
 .hero-contact{font-size:15px;color:var(--gray);margin-bottom:32px}
 .hero-contact a{color:var(--gray);text-decoration:none}
 .hero-contact a:hover{color:var(--blue)}
-.hero-intro{font-size:16px;color:#555;line-height:1.8;text-align:left;background:#fff;padding:24px 28px;border-radius:12px;box-shadow:var(--shadow);margin-bottom:28px}
+.hero-intro{font-size:16px;color:#555;line-height:1.8;text-align:left;background:#fff;padding:24px 28px;border-radius:12px;box-shadow:var(--shadow);margin-bottom:28px;overflow-wrap:break-word;word-break:break-all;word-break:auto-phrase}
 .hero-tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .hero-tags span{background:var(--blue);color:#fff;padding:5px 14px;border-radius:20px;font-size:13px;font-weight:500}
 .hero-tags span.outline{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
@@ -137,8 +137,13 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",
   .menu-toggle{display:block}
   .nav-links{display:none;position:absolute;top:60px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 24px;gap:16px;box-shadow:0 8px 20px rgba(0,0,0,.1)}
   .nav-links.open{display:flex}
+  .hero{padding:80px 16px 40px}
+  .hero-content{max-width:100%;overflow:hidden}
   .hero h1{font-size:32px}
   .hero-tagline{font-size:17px}
+  .hero-intro{padding:16px 18px;font-size:15px}
+  .hero-tags span{font-size:12px;padding:4px 10px}
+  .tiktok-accounts{flex-direction:column}
   .edu-grid{grid-template-columns:1fr}
   .img-grid{grid-template-columns:repeat(2,1fr)}
   .img-grid.cols-4{grid-template-columns:repeat(2,1fr)}
@@ -183,7 +188,7 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",
       <a href="tel:15072447901">15072447901</a> &nbsp;|&nbsp;
       <a href="mailto:hugrace2021@163.com">hugrace2021@163.com</a>
     </p>
-    <div class="hero-intro" style="width: 606px; height: 96.7969px; box-sizing: border-box; transform: translate(81px, -14px);"><p class="p1" style="width: 489px; height: 102.391px; box-sizing: border-box; transform: translate(33px, -16px);">具备品牌、增长、电商、AI自动化及AIGC复合背景，擅长利用AI工具提升内容生产及运营效率，能够独立完成网站建设、品牌视觉设计、自动化工作流搭建及内容营销体系建设。</p></div>
+    <div class="hero-intro"><p>具备品牌、增长、电商、AI自动化及AIGC复合背景，擅长利用AI工具提升内容生产及运营效率，能够独立完成网站建设、品牌视觉设计、自动化工作流搭建及内容营销体系建设。</p></div>
     <div class="hero-tags">
       <span>品牌战略</span>
       <span>内容营销</span>
