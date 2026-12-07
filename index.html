@@ -85,6 +85,15 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",
 .tab-panel.active{display:block}
 .tab-caption{font-size:15px;color:var(--gray);margin-bottom:20px;padding:12px 16px;background:#f0f4f8;border-radius:8px;border-left:3px solid var(--blue)}
 
+/* Brand cases */
+#brand-cases{scroll-margin-top:76px}
+.case-study + .case-study{border-top:1px solid #dce4ef;margin-top:32px;padding-top:28px}
+.case-study h3{font-size:21px;color:var(--dark);margin-bottom:8px}
+.case-study p{font-size:15px;color:#444;margin-bottom:12px}
+.case-study .img-grid{margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.case-study .img-grid a{display:block}
+.case-study .img-grid img{display:block}
+
 /* Image Grid */
 .img-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .img-grid.cols-2{grid-template-columns:repeat(2,1fr)}
@@ -230,6 +239,7 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",
           <li><span class="highlight">展会与消费者洞察：</span>参与上海玩具展品牌物料及产品手册筹备，设计中英文现场消费者问卷和参与机制，结合现场反馈和社媒评论复盘品牌认知与产品吸引力，提出展位传播、品牌故事及产品触点的优化建议。</li>
           <li><span class="highlight">团队管理与跨部门协作：</span>负责品牌团队岗位分工、招聘面试和绩效指标设计，协调产品、设计、TikTok、独立站及 B2B 业务团队，明确负责人、交付节点和验收要求。</li>
         </ul>
+        <a href="#brand-cases" class="website-link" id="cutebee-case-link">查看 CuteBee 品牌营销案例</a>
       </div>
 
       <!-- NBG -->
@@ -314,13 +324,39 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",
 <section class="section" id="portfolio">
   <div class="section-inner fade-in visible">
     <h2 class="section-title">作品集</h2>
-    <p class="section-subtitle">海报、视频、AI 提效&nbsp;</p>
+    <p class="section-subtitle">品牌营销案例、海报、视频与 AI 提效</p>
 
     <div class="tabs">
-      <button class="tab-btn active" onclick="switchTab('aigc')">AIGC 电商素材</button>
-      <button class="tab-btn" onclick="switchTab('marketing')">营销设计物料</button>
-      <button class="tab-btn" onclick="switchTab('ai-efficiency')">AI 提效案例</button>
-      <button class="tab-btn" onclick="switchTab('videos')">视频作品</button>
+      <button type="button" class="tab-btn active" data-tab="aigc" aria-controls="tab-aigc" aria-pressed="true">AIGC 电商素材</button>
+      <button type="button" class="tab-btn" data-tab="marketing" aria-controls="tab-marketing" aria-pressed="false">营销设计物料</button>
+      <button type="button" class="tab-btn" data-tab="ai-efficiency" aria-controls="tab-ai-efficiency" aria-pressed="false">AI 提效案例</button>
+      <button type="button" class="tab-btn" data-tab="videos" aria-controls="tab-videos" aria-pressed="false">视频作品</button>
+      <button type="button" class="tab-btn" data-tab="brand" id="brand-cases" aria-controls="tab-brand" aria-pressed="false">品牌营销案例</button>
+    </div>
+
+    <div class="tab-panel" id="tab-brand">
+      <article class="case-study" aria-labelledby="cutebee-imc-title">
+        <h3 id="cutebee-imc-title">蒸汽火车新品上市 IMC</h3>
+        <p>主导整合营销方向与方案定稿，面向成人高阶拼装与收藏玩家，提炼产品故事、购买理由和渠道内容方向。</p>
+        <ul class="timeline-list">
+          <li><span class="highlight">受众选择</span>　锁定高阶拼装与收藏玩家，将礼赠、复古冒险、家居陈列和铁路兴趣设为待验证方向。</li>
+          <li><span class="highlight">传播创意</span>　提出「时光之外的车站」（The Station Beyond Time），用钟楼、站棚和蒸汽机车串起产品故事，呈现拼装挑战与成品陈列价值。</li>
+          <li><span class="highlight">渠道分工</span>　主视频建立产品认知，短视频和达人内容验证兴趣，营销邮件承接预热与上市沟通，Shopify 商品页说明工艺、难度和陈列场景。方案将收藏、有效评论和商品页访问列为内容测试信号。</li>
+        </ul>
+      </article>
+
+      <article class="case-study" aria-labelledby="cutebee-handbook-title">
+        <h3 id="cutebee-handbook-title">上海玩具展英文产品手册</h3>
+        <p>参与展会手册筹备、产品系列信息梳理与设计对接。精选跨页展示英文品牌介绍、产品系列目录，以及如何通过场景图和功能分解呈现单品卖点。</p>
+        <div class="img-grid">
+          <a href="assets/images/cutebee-handbook-overview.webp" class="case-image" aria-label="放大查看英文品牌介绍与系列目录跨页">
+            <img src="assets/images/cutebee-handbook-overview.webp" alt="上海玩具展英文手册的品牌介绍与产品系列目录跨页" width="1800" height="871" loading="lazy">
+          </a>
+          <a href="assets/images/cutebee-handbook-bread-factory.webp" class="case-image" aria-label="放大查看 Bread Factory 产品卖点跨页">
+            <img src="assets/images/cutebee-handbook-bread-factory.webp" alt="上海玩具展英文手册中 Bread Factory 的场景主图和功能说明跨页" width="1800" height="871" loading="lazy">
+          </a>
+        </div>
+      </article>
     </div>
 
     <!-- AIGC -->
@@ -534,15 +570,36 @@ window.addEventListener('scroll', () => {
 // Tab switching
 function switchTab(id) {
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(button => {
+    const selected = button.dataset.tab === id;
+    button.classList.toggle('active', selected);
+    button.setAttribute('aria-pressed', String(selected));
+  });
   document.getElementById('tab-' + id).classList.add('active');
-  event.target.classList.add('active');
 }
+document.querySelectorAll('.tab-btn').forEach(button => {
+  button.addEventListener('click', () => switchTab(button.dataset.tab));
+});
+document.getElementById('cutebee-case-link').addEventListener('click', () => switchTab('brand'));
+function showLinkedCase() {
+  if (location.hash === '#brand-cases') switchTab('brand');
+}
+window.addEventListener('hashchange', showLinkedCase);
+showLinkedCase();
+
+document.querySelectorAll('.case-image').forEach(link => {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    openLightbox(link.querySelector('img'));
+  });
+});
 
 // Lightbox
 function openLightbox(img) {
   const lb = document.getElementById('lightbox');
-  document.getElementById('lightbox-img').src = img.src;
+  const preview = document.getElementById('lightbox-img');
+  preview.src = img.src;
+  preview.alt = img.alt;
   lb.classList.add('open');
   document.body.style.overflow = 'hidden';
 }
